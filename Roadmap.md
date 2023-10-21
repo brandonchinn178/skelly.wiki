@@ -26,6 +26,7 @@ V1:
     * `import Foo.Bar` will first look for `Foo/Bar.hs`, then `Foo/Bar/_.hs` if it doesn't exist
     * See if we can use a frontend plugin for this
     * Will be useful with the test framework: `Foo/Bar/_.hs`, `Foo/Bar/_.spec.hs`
+* [ ] `skelly gc`: garbage collect unused build artifacts
 
 V2:
 * [ ] `skelly bench`
