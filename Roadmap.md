@@ -27,6 +27,12 @@ V1:
     * See if we can use a frontend plugin for this
     * Will be useful with the test framework: `Foo/Bar/_.hs`, `Foo/Bar/_.spec.hs`
 * [ ] `skelly gc`: garbage collect unused build artifacts
+* [ ] Add `lib.modules`
+    * Default: `[{ pattern = "*", type = "exposed" }]`
+    * Allows hiding modules like `{ pattern = "Foo.Bar.*", type = "hidden" }`
+    * Algorithm: module matches closest pattern
+        * Get all patterns that match module name
+        * Choose the pattern with fewest number of components matched by the wildcard
 
 V2:
 * [ ] `skelly bench`
